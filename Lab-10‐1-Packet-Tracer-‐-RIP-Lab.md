@@ -1,0 +1,3 @@
+In this lab the goals were to Review basic router and switch configuration, Enable RIPv2 on a router, we have been doing this, and Observe and inspect RIPv2 Packets. 
+This lab was very easy
+everything is done for you all you have to do is put in RIP networks and specify what network you want to connect to. go into terminal or the csi and type conf then router and put in version two and then the network you want to connect to network 192.168.30.0. do this to all 3 and submit screenshots. next is the packet info and description they are roughly the same not much changes besides the numbers 
