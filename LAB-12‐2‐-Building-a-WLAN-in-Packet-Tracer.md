@@ -1,0 +1,1 @@
+This is an easy to follow lab and easy to do. when it came to the cross over cable connection make sure they are in the correct ports. 0/0 is in the websever and 0/1 is in the Wireless connection. that was the only problem i came across
